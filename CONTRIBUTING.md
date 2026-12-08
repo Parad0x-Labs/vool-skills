@@ -16,7 +16,7 @@ version is in [AGENTS.md](AGENTS.md).
 - **A skill never grants anything.** It cannot grant a permission, approve an action, raise a spending
   limit or turn a setting on. What a skill can and can never do is in
   [Skill tools and limits](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md#what-a-skill-can-and-can-never-do)
-  (ships with VOOL 0.7.7).
+  (in VOOL 0.8 and later).
 - Never put a key, password, recovery phrase or private file in a skill, an issue or a pull request. Pull
   requests are public from the first push.
 
@@ -24,7 +24,7 @@ version is in [AGENTS.md](AGENTS.md).
 
 - A VOOL source checkout with its Python packages installed (Python 3.11 or newer). See *Development
   setup* in VOOL's [CONTRIBUTING.md](https://github.com/Parad0x-Labs/vool/blob/main/CONTRIBUTING.md).
-- The commands `new`, `try`, `zip` and `call` ship with VOOL 0.7.7. `init`, `lint`, `pack`, `check` and
+- The commands `new`, `try`, `zip` and `call` are in VOOL 0.8 and later. `init`, `lint`, `pack`, `check` and
   `submission-link` are in VOOL today. With an earlier checkout: copy a skill folder from `skills/`
   instead of `new`, zip it with `zip -r` instead of `zip`, test in your own VOOL
   ([step 7](#7-install-it-in-your-own-vool)) instead of `try`, and write `metadata.json` for step 8 by
@@ -96,12 +96,12 @@ Frontmatter keys VOOL reads:
 | `description` | yes | What the skill does, then a sentence that starts "Use when ...", in specific words. VOOL compares it with the person's message. It may not be empty. Every skill here follows this pattern. |
 | `triggers` | recommended | Short phrases (2 to 4 words) a person really types when they want this skill. A YAML list. |
 | `license` | yes, here | `MIT`. The full text goes in the `LICENSE` file beside `SKILL.md`. |
-| `allowed-tools` | no | The VOOL tools the skill may use on the turns it is picked. Every name must be a real VOOL tool, from [the tool table](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md#the-tools-a-skill-may-name) (ships with VOOL 0.7.7). It narrows what VOOL offers; it never grants a permission. |
+| `allowed-tools` | no | The VOOL tools the skill may use on the turns it is picked. Every name must be a real VOOL tool, from [the tool table](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md#the-tools-a-skill-may-name) (in VOOL 0.8 and later). It narrows what VOOL offers; it never grants a permission. |
 | `permissions` | no | A statement of the permission ids the tools in `allowed-tools` need. It grants nothing. Leave it out unless you want the validator to check it. |
 
 How VOOL picks a skill, and why one shared word is not enough, is in section 6 of
 [Build and test a skill](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/build-and-test-a-skill.md#6-how-picking-works)
-(ships with VOOL 0.7.7).
+(in VOOL 0.8 and later).
 
 ## How the skills here are written
 
@@ -182,7 +182,7 @@ Write so the answer has a visible marker (a fixed first heading, a fixed last li
 at a glance whether the skill was used.
 
 If the skill uses VOOL tools, add `allowed-tools` with names from
-[the tool table](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md#the-tools-a-skill-may-name) (ships with VOOL 0.7.7).
+[the tool table](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md#the-tools-a-skill-may-name) (in VOOL 0.8 and later).
 Write the instructions so the answer still makes sense when the person says no to a tool call.
 
 ### 4. Try it
@@ -228,7 +228,7 @@ PYTHONPATH="$VOOL_SRC" python -m tools.community_skills call email.read --args '
 uses. `--mode auto` checks Auto mode, and `--approve` clicks **Allow once** for you and calls again. What
 each reply means is in
 [Refusals and what they mean](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md#refusals-and-what-they-mean)
-(ships with VOOL 0.7.7).
+(in VOOL 0.8 and later).
 
 ### 6. Write the zip
 

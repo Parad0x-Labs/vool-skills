@@ -31,7 +31,7 @@ A skill can:
 
 - add instructions to the turns where it is picked;
 - narrow the tools VOOL offers on those turns with `allowed-tools`, using only real tool names from
-  [the tool table](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md#the-tools-a-skill-may-name) (ships with VOOL 0.7.7);
+  [the tool table](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md#the-tools-a-skill-may-name) (in VOOL 0.8 and later);
 - ask VOOL to use one of those tools. Every call goes through the same Manual/Auto permission check as any
   other call, and the person may say no.
 
@@ -47,7 +47,7 @@ A skill can never:
 
 The full list, what Manual and Auto mode ask for, and every refusal a skill can run into are in
 [Skill tools and limits](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md)
-(ships with VOOL 0.7.7). Read it before you write `allowed-tools`.
+(in VOOL 0.8 and later). Read it before you write `allowed-tools`.
 
 Content rules (the Skill Codex's checks refuse a skill that breaks one):
 
@@ -62,7 +62,7 @@ Content rules (the Skill Codex's checks refuse a skill that breaks one):
 ## Commands
 
 From a VOOL source checkout, in a folder of your own outside both repositories. `new`, `try`, `zip` and
-`call` ship with VOOL 0.7.7; `init`, `lint`, `pack`, `check` and `submission-link` are in VOOL today.
+`call` are in VOOL 0.8 and later; `init`, `lint`, `pack`, `check` and `submission-link` are in VOOL today.
 
 ```sh
 export VOOL_SRC=/full/path/to/vool
@@ -113,7 +113,7 @@ Report the exact commands and their full output. A pass on one ask is not proof 
 ## More
 
 - [Build and test a skill](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/build-and-test-a-skill.md)
-  (ships with VOOL 0.7.7): the format, how picking works, install routes, update and remove.
+  (in VOOL 0.8 and later): the format, how picking works, install routes, update and remove.
 - [Author guide](https://github.com/Parad0x-Labs/vool/blob/main/docs/registry/AUTHOR-GUIDE.md): packages,
   metadata and the Skill Codex.
 - Plugins (new tools, not instructions) go to
