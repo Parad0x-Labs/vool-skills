@@ -60,7 +60,7 @@ This works for every skill here, with or without tools, and needs no key.
    your next message.*
 
 More on this in [Make your own skill](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/make-your-own-skill.md)
-(ships with VOOL 0.7.7), steps 8 and 9.
+(in VOOL 0.8 and later), steps 8 and 9.
 
 ## Skills (70)
 
@@ -196,7 +196,7 @@ More on this in [Make your own skill](https://github.com/Parad0x-Labs/vool/blob/
 You don't need this repository to make a skill for yourself. In a VOOL chat, say *make me a skill that ...*
 and VOOL writes it with you: see
 [Make your own skill](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/make-your-own-skill.md)
-(ships with VOOL 0.7.7).
+(in VOOL 0.8 and later).
 
 For developers and coding agents who write `SKILL.md` files directly, VOOL's SDK does the work. From a VOOL
 source checkout, in a folder of your own:
@@ -221,14 +221,14 @@ PYTHONPATH="$VOOL_SRC" python -m tools.community_skills try meeting-actions \
 
 `try` runs in a throwaway profile it makes and removes itself, never your real VOOL. It prints `ok` or
 `FAIL` for each ask and ends with `"status":"passed"` when every ask behaved. `new`, `try`, `zip` and `call`
-ship with VOOL 0.7.7; `init`, `lint`, `pack`, `check` and `submission-link` are in VOOL today.
+are in VOOL 0.8 and later; `init`, `lint`, `pack`, `check` and `submission-link` are in VOOL today.
 
 Read next:
 
 - [Build and test a skill](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/build-and-test-a-skill.md)
-  (ships with VOOL 0.7.7): the `SKILL.md` format, how picking works, installing and testing in your own VOOL.
+  (in VOOL 0.8 and later): the `SKILL.md` format, how picking works, installing and testing in your own VOOL.
 - [Skill tools and limits](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skill-tools-and-limits.md)
-  (ships with VOOL 0.7.7): which tools a skill may name, what Manual and Auto mode ask for, and every
+  (in VOOL 0.8 and later): which tools a skill may name, what Manual and Auto mode ask for, and every
   refusal a skill can run into.
 - [CONTRIBUTING.md](CONTRIBUTING.md): every step from a new skill to a pull request here.
 - [AGENTS.md](AGENTS.md): the short version for a coding agent.
