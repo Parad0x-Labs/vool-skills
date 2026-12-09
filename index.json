@@ -1145,6 +1145,35 @@
    "banner": "skills/price-data-reader/assets/banner.png"
   },
   {
+   "id": "vool-team/kalshi-polymarket-locker",
+   "folder": "skills/kalshi-polymarket-locker",
+   "title": "Locker Free",
+   "summary": "Look up a Kalshi or Polymarket market and see what an order would really cost after fees. Read-only, no account.",
+   "version": "1.0.0",
+   "category": "money-crypto",
+   "category_label": "Money & crypto",
+   "subcategory": "market-data",
+   "subcategory_label": "Market data (read-only)",
+   "languages": [
+    "en"
+   ],
+   "needs": [
+    "search_web"
+   ],
+   "tools": [
+    "web.fetch",
+    "web.search"
+   ],
+   "uses": [
+    "Web search"
+   ],
+   "package": "packages/kalshi-polymarket-locker.vool.json",
+   "package_sha256": "faf70b18a96aefbe33cc3f2832c2fd77ae213f4cec44593d95a42e7d2f33c646",
+   "package_bytes": 71977,
+   "icon": "skills/kalshi-polymarket-locker/assets/icon.png",
+   "banner": "skills/kalshi-polymarket-locker/assets/banner.png"
+  },
+  {
    "id": "vool-team/privacy-checkup",
    "folder": "skills/privacy-checkup",
    "title": "Privacy checkup",
