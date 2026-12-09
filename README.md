@@ -62,9 +62,9 @@ This works for every skill here, with or without tools, and needs no key.
 More on this in [Make your own skill](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/make-your-own-skill.md)
 (in VOOL 0.8 and later), steps 8 and 9.
 
-## Skills (70)
+## Skills (71)
 
-51 skills are text only. 19 use VOOL tools; the **Uses** column names them.
+51 skills are text only. 20 use VOOL tools; the **Uses** column names them.
 
 ### Writing
 
@@ -125,6 +125,7 @@ More on this in [Make your own skill](https://github.com/Parad0x-Labs/vool/blob/
 | [Budget from spending](skills/budget-from-spending/SKILL.md) | Sort the spending you paste into categories and suggest a simple monthly budget. | Text only |
 | [Invoice writer](skills/invoice-writer/SKILL.md) | Write a clear invoice from your work details, with totals checked line by line. | Text only |
 | [Price data reader](skills/price-data-reader/SKILL.md) | Describe what the price figures you paste show, without predictions or advice. | Text only |
+| [Locker Free](skills/kalshi-polymarket-locker/SKILL.md) | Look up a Kalshi or Polymarket market and see what an order would really cost after fees. Read-only, no account. | Web search |
 | [Receipt organizer](skills/receipt-organizer/SKILL.md) | Turn receipts you paste into a tidy, dated list with totals by category. | Text only |
 | [Tax notes organizer](skills/tax-notes-organizer/SKILL.md) | Organize your income and expense notes into a tidy list to bring to a tax professional. | Text only |
 | [Transaction explainer](skills/transaction-explainer/SKILL.md) | Explain in plain words what a crypto transaction or wallet message you paste means. | Text only |
