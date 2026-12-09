@@ -424,7 +424,7 @@ permission in VOOL, and it is not yet a listing in the Skill Codex (see the next
 - **Browse** in Skills & Plugins shows a copy of this repository's text-only skills that ships with the
   VOOL app, pinned to an exact commit. A change here shows up there in a later VOOL release.
 - Anyone can also paste this repository's address into the Skills & Plugins search box and add a
-  text-only skill from it as it is today, after an Eyebrow scan (see [README.md](README.md#add-a-skill-to-your-vool)).
+  text-only skill from it as it is today, after a check on their own device (see [README.md](README.md#add-a-skill-to-your-vool)).
   Skills with `allowed-tools` can't be added that way.
 - The **Skill Codex** tab lists packages that passed the Skill Codex's checks and signing. For an outside
   author that step is not open yet. How it works is in VOOL's
