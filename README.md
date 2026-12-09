@@ -6,40 +6,36 @@ message for a scam. Skills hold text only: no programs, scripts or downloads.
 
 Skills teach; plugins add tools. Need code or a service connection instead of written instructions? That is
 a plugin, in its own repository: [Parad0x-Labs/vool-plugins](https://github.com/Parad0x-Labs/vool-plugins).
-Plugins are planned for VOOL 0.8, not released yet.
+Plugins need VOOL 0.8.0 or newer.
 
 A skill never changes VOOL's own settings, spending limits or approvals. Skills that use VOOL tools (email,
 notes, files, the browser and others) still go through those tools' own settings and approvals.
 
-**[Add a skill to your VOOL](#add-a-skill-to-your-vool) · [Skills (70)](#skills-70) ·
+**[Add a skill to your VOOL](#add-a-skill-to-your-vool) · [Skills (71)](#skills-71) ·
 [Make a skill](#make-a-skill) · [Contributing](CONTRIBUTING.md) · [For coding agents](AGENTS.md)**
 
 ## Add a skill to your VOOL
 
-There are two ways. The first needs an Eyebrow key; the second needs nothing extra.
+There are two ways. Neither needs a key or an account. This describes VOOL 0.8 (current release:
+[0.8.1-beta](https://github.com/Parad0x-Labs/vool/releases/latest)).
 
 ### From Skills & Plugins
 
-1. In the VOOL sidebar, open **Home > Skills & Plugins**. **Browse** lists VOOL's own skills first. These
-   are the text-only skills below, in the version that came with your VOOL.
-2. Open a skill. Before anything is installed, VOOL sends the skill's text to Eyebrow, a separate scanning
-   service, for one scan. Add your Eyebrow key in **Settings > API Keys** first. Without it, VOOL says
-   *Add your Eyebrow key in Settings → API Keys first.* Each scan uses your Eyebrow allowance.
-3. Press **Scan with Eyebrow**. **Run local check** is a free check on your own computer. It can run
-   beside the scan, but it does not replace it.
-4. Read the report, then press **Accept and enable**.
+1. In the VOOL sidebar, open **Home > Skills & Plugins**. **Browse** lists VOOL's own skills first: the
+   skills below, in the version that came with your VOOL.
+2. Open a skill and press **Add this skill**. VOOL checks on your computer that the file is exactly the one
+   it shipped, then reads it for risky instructions. Nothing is sent anywhere.
+3. If the check is clean, press **Add and turn on**. If it flagged something, read it first.
 
 To see this repository as it is today, paste `https://github.com/Parad0x-Labs/vool-skills` into the search
-box (*Search skills, plugins or paste a GitHub repository…*) and press Enter. Open a skill, press **Check
-compatibility**, then **Download and scan**.
+box (*Search skills, or paste a GitHub link…*) and press Enter. Open a skill, press **Check
+compatibility**, then **Download and scan**. VOOL downloads the skill at one fixed version and checks it on
+this device; a scanner plugin you turned on adds a second report.
 
 Each skill folder here also holds the skill's pictures (`assets/icon.png` and `assets/banner.png`). VOOL's
 GitHub check counts those as extra files, so for a skill from this repository it shows *This skill includes
 supporting files or scripts.* Until VOOL's check accepts the pictures, add these skills from **Browse** or as a
 zip, below.
-
-Planned for VOOL 0.8, not released yet: skills from GitHub are checked on your device, with no key needed,
-and a scanner plugin can add a second check.
 
 Skills that use VOOL tools (the ones with a tool in the **Uses** column) can't be added from GitHub: VOOL
 shows *This skill declares a host-specific tool list that needs a VOOL mapping.* VOOL lists them in the
@@ -56,6 +52,7 @@ This works for every skill here, with or without tools, and needs no key.
    and a `README.md` or `README.txt`. VOOL refuses any other file.
 3. In a VOOL chat, attach the zip and say `import this skill`. VOOL shows you the skill first. It is not on
    yet.
+   From VOOL 0.8.1 you can also name a zip already on your computer by its path instead of attaching it.
 4. Say `turn it on` and click **Allow once**. VOOL replies *Added the skill "Inbox triage". It is on from
    your next message.*
 
