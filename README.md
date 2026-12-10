@@ -27,20 +27,10 @@ There are two ways. Neither needs a key or an account. This describes VOOL 0.8 (
    it shipped, then reads it for risky instructions. Nothing is sent anywhere.
 3. If the check is clean, press **Add and turn on**. If it flagged something, read it first.
 
-To see this repository as it is today, paste `https://github.com/Parad0x-Labs/vool-skills` into the search
-box (*Search skills, or paste a GitHub link…*) and press Enter. Open a skill, press **Check
-compatibility**, then **Download and scan**. VOOL downloads the skill at one fixed version and checks it on
-this device; a scanner plugin you turned on adds a second report.
-
-Each skill folder here also holds the skill's pictures (`assets/icon.png` and `assets/banner.png`). VOOL's
-GitHub check counts those as extra files, so for a skill from this repository it shows *This skill includes
-supporting files or scripts.* Until VOOL's check accepts the pictures, add these skills from **Browse** or as a
-zip, below.
-
-Skills that use VOOL tools (the ones with a tool in the **Uses** column) can't be added from GitHub: VOOL
-shows *This skill declares a host-specific tool list that needs a VOOL mapping.* VOOL lists them in the
-**Skill Codex** tab ([Skills and plugins](https://github.com/Parad0x-Labs/vool/blob/main/docs/guides/skills-and-plugins.md)),
-or add them as a zip, below.
+To read this repository as it is today, paste `https://github.com/Parad0x-Labs/vool-skills` into the
+search box (*Search skills, or paste a GitHub link…*) and press Enter. Open a skill and press **Check
+compatibility** to see it checked against your VOOL. To add one, use **Browse** above for the skills that
+came with your VOOL, or a zip, below, which works for every skill here, with or without tools.
 
 ### As a zip, in chat
 
